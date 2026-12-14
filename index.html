@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NodeBoy Pocket Games</title>
+  <!-- ESP Web Tools script -->
+  <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+</head>
+<body>
+  <h1>NodeBoy Pocket Games</h1>
+  <p>Connect your NodeBoy Pocket via USB-C, then install using the buttons below on either Chrome, Edge, Brave, or Opera.</p>
+
+  <div>
+    <h2>Decode Frens: Chaos Cafe</h2>
+    <!-- Install button pointing to this game's manifest -->
+    <esp-web-install-button manifest="manifests/decode-frens-chaos-cafe.json"></esp-web-install-button>
+  </div>
+
+  <div>
+    <h2>Gone Fishin'</h2>
+    <esp-web-install-button manifest="manifests/gone-fishin.json"></esp-web-install-button>
+  </div>
+
+  <div>
+    <h2>Dejin MotoXross</h2>
+    <esp-web-install-button manifest="manifests/denjin-motoxross.json"></esp-web-install-button>
+  </div>
+
+</body>
+</html>
