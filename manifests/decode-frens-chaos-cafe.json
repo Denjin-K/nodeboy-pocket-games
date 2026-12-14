@@ -1,0 +1,16 @@
+{
+  "name": "Decode Frens: Chaos Cafe",
+  "version": "1.0.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        { "path": "../shared/bootloader.bin", "offset": 0 },
+        { "path": "../shared/partitions.bin", "offset": 32768 },
+        { "path": "../shared/boot_app0.bin", "offset": 57344 },
+        { "path": "../games/decode-frens-chaos-cafe.bin", "offset": 65536 }
+      ]
+    }
+  ]
+}
